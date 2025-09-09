@@ -1,0 +1,45 @@
+main {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+main > div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+form {
+    display: flex;
+    /*ativa o flex*/
+    flex-direction: column;
+    justify-content: space-between;
+    /*alinha na direção do flex*/
+    align-items: center;
+    gap: 15px;
+    padding: 3%;
+}
+
+.estilo-formulario {
+    max-width: 360px;
+}
+
+.formulario-cal{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 5px;
+}
+form > h1 {
+ text-transform: uppercase;
+ color: var(--cor-lilas-claro);
+}
+select{
+    width: 100%;
+}
+
+
